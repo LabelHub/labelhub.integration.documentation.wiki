@@ -9,7 +9,7 @@
 | shape               | enum    |          | `special` | The shape of the label. Options: `square`, `round`, `oval` or `special`               |
 | width               | decimal |  Yes     |           | Width of the label                                                                    |
 | height              | decimal |  Yes     |           | Height of the label                                                                   |
-| cornerRadius        | decimal |          |           | The radius of the corners of the label                                                |
+| cornerRadius        | decimal |          | 0         | The radius of the corners of the label                                                |
 | labelsAcross        | integer |          | 0         | Number of labels side-by-side on the final roll/sheet (**not on the die!**). Usually `1`  |
 | labelsForward       | integer |          | 0         | Number of labels forward on the final roll/sheet (**not on the die!**). Often `1000`      |
 | dieNo               | string  |  Yes     |           | Foreign key for [die](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Die) |
