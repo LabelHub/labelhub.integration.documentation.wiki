@@ -55,4 +55,7 @@
 ```
 
 ## Notes
-Note on the material: In the near future it will be possible to load multiple materials on one label inside LabelHub. This is why label-v6 has multiple material-fields, but only one is currently loaded. If `material2` and `material3` are populated they will be imported later on when the multi-material option is available inside LabelHub. This is expected to happen mid/late 2022.
+### Materials
+In the near future it will be possible to load multiple materials on one label inside LabelHub. This is why label-v6 has multiple material-fields, but only one is currently loaded. If `material2` and `material3` are populated they will be imported later on when the multi-material option is available inside LabelHub. This is expected to happen mid/late 2022.
+### Lacquer/varnish
+As described on the [lacquer details page](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Lacquer#notes) LabelHub is currently transitioning from using the term "lacquer" to the correct term "varnish". As of now the fields are still named `lacquer` in the integrations, but will be displayed as `varnish` inside LabelHub. In a later revision of the integration this will be corrected.
