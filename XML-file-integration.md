@@ -1,0 +1,46 @@
+# XML description
+
+## General root formatting
+XML files need to have a single root element and in the case of integration with LabelHub the naming of the root element is used to determin what type of entity is in the file. Currently these rootnames/entities are valid:
+* brandowner
+* die
+* label
+* material
+* lacquer
+
+The encoding in the prolog-element is used to determin the encoding for the import. It is highly recommended to use UTF-8 as encoding since it is the only one LabelHub official support.
+
+Sample of XML-file format illustrating the prolog and a die rootelement
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<die version="3">
+  ...
+</die>
+```
+
+## Versioning
+LabelHub uses a versioning system of the XML-structure to make integrations more resilient. A new version is introduced when a breaking change are made, eg. renaming a field. The versioning is done via the version-attribute on the root element. Each entity type has it's own series of versionnumbers, here is the latest version numbers for each entitytype:
+| EntityType | Latest version |
+| ----------- | ----------- |
+| brandowner | 1 |
+| die        | 3 |
+| label      | 6 |
+| lacquer    | 2 |
+| material   | 2 |
+
+It is always recommended to use the latest version, but older versions will be kept working as long as possible(and as long as someone uses them). If a very old version is used LabelHub might contact you and help you upgrade to a newer version.
+
+## Localization
+Some entities uses floating point numbers and in order to ease formatting of those, it is possible to override decimal- and/or thousandsseperators. This is also done as an attribute on the root element. 
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<die version="3" decimalsep="," thousandsep="." >
+  ...
+  <width>117,5</width>
+  ...
+  <labelsForward>1.000</labelsForward>
+  ...
+</die>
+```
+The default decimal seperator is a period/full stop. The default thousandsseperator is none/empty. An example of a default number would be `1234.56`. Is possible it is recommended to use the default and not override the seperators.
