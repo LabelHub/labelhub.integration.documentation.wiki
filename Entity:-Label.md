@@ -1,0 +1,55 @@
+# Label v6
+## Properties
+| Name                | Type    | Required | Default   | Notes                                                                                 |
+| ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
+| brandOwnerNo        | string  |  Yes     |           | Foreign key to the [BrandOwner](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-BrandOwner) who owns the label |
+| labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer. Usually the primary product number              |
+| labelNoBrandOwner   | string  |          |           | The labelnumber for the brandowner. Optional but highly recommended for usabilithy!   |
+| description         | string  |  Yes     |           |                                                                                       |
+| shape               | enum    |          | `special` | The shape of the label. Options: `square`, `round`, `oval` or `special`               |
+| width               | decimal |  Yes     |           | Width of the label                                                                    |
+| height              | decimal |  Yes     |           | Height of the label                                                                   |
+| cornerRadius        | decimal |          |           | The radius of the corners of the label                                                |
+| labelsAcross        | integer |          | 0         | Number of labels side-by-side on the final roll/sheet (not on the die!). Usually `1`  |
+| labelsForward       | integer |          | 0         | Number of labels forward on the final roll/sheet (not on the die!). Often `1000`      |
+| dieNo               | string  |  Yes     |           | Foreign key for [die](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Die) |
+| directionNo         | string  |  Yes     |           | Foreign key for how the labels are finished. Usually between `1`-`8` or `sheet` or `fanfold` |
+| materialNo1         | string  |          | (none)    | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material)         |
+| materialNo2         | string  |          |           | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material). Note: Currently not imported!         |
+| materialNo3         | string  |          |           | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material). Note: Currently not imported!         |
+| lacquerNo           | string  |          | (none)    | Foreign key for the [lacquer](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Lacquer)(varnish)                                                  |
+| coreNo              | string  |          | (none)    | Foreign key for the core used on the final product. This usually coresponds to the diameter of the rollcore, eg. `76`   |
+| deleted             | boolean |          | `false`   | Option to mark a label as deleted. Set to `true` to mark it as deleted or leave empty or set to `false` to mark it as active  |
+| printMethod         | enum    |          | `digital` | The printmethod this die is intended for. Values: `digital` or `flexo`                |
+| stockQuantity       | integer |          |           | The shape of the labels on the die. Options: `square`, `round`, `oval` or `special`   |
+| notesInternal       | enum    |          | `special` | The shape of the labels on the die. Options: `square`, `round`, `oval` or `special`   |
+| notesExternal       | enum    |          | `special` | The shape of the labels on the die. Options: `square`, `round`, `oval` or `special`   |
+
+## Sample
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<label version="6" thousandsep="." decimalsep=",">
+  <brandOwnerNo>88876888</brandOwnerNo>
+  <labelNoManufacturer>200001</labelNoManufacturer>
+  <labelNoBrandOwner>12345</labelNoBrandOwner>
+  <description>Tanzania Coffee</description>
+  <shape>Special</shape>
+  <width>117,5</width>
+  <height>186</height>
+  <cornerRadius>2</cornerRadius>
+  <directionNo>8</directionNo>
+  <labelsAcross>1</labelsAcross>
+  <labelsForward>1.000</labelsForward>
+  <dieNo>11222</dieNo>
+  <materialNo1>89407</materialNo1>
+  <materialNo2/>
+  <materialNo3/>
+  <lacquerNo/>
+  <coreNo>76</coreNo>
+  <deleted>false</deleted>
+  <printMethod>Digital</printMethod>
+  <stockQuantity>0</stockQuantity>
+  <notesInternal>Notes only for manufacturer</notesInternal>
+  <notesExternal>Notes seen by manufacturer and customer</notesExternal>
+</label>
+```
