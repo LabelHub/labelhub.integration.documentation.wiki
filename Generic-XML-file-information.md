@@ -35,12 +35,12 @@ It is always recommended to use the latest version, but older versions will be k
 Some entities uses floating point numbers and in order to ease formatting of those, it is possible to override decimal- and/or thousandsseperators. This is also done as an attribute on the root element. 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<die version="3" decimalsep="," thousandsep="." >
+<label version="3" decimalsep="," thousandsep="." >
   ...
   <width>117,5</width>
   ...
   <labelsForward>1.000</labelsForward>
   ...
-</die>
+</label>
 ```
 The default decimal seperator is a period/full stop. The default thousandsseperator is none/empty. An example of a default number would be `1234.56`. Is possible it is recommended to use the default and not override the seperators.
