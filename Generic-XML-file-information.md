@@ -44,3 +44,6 @@ Some entities uses floating point numbers and in order to ease formatting of tho
 </label>
 ```
 The default decimal seperator is a period/full stop. The default thousandsseperator is none/empty. An example of a default number would be `1234.56`. Is possible it is recommended to use the default and not override the seperators.
+
+## Naming of files
+The name of the files sent to LabelHub does not have any technical effect on the import itself. The only requirment is that the files have the `.xml`-extension. However, it is our experience that naming the file with the pattern `{entityType}_{primarykey}.xml`(eg. `label_1234.xml`) makes things easy to debug in case of issues. Another option is to add a timestamp to make them unique if that is desired (eg. `{entityType}_{primarykey}_{epochtimestamp}.xml` => `label_1234_1646736715.xml`)
