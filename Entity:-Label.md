@@ -29,9 +29,9 @@
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <label version="6" thousandsep="." decimalsep=",">
-  <brandOwnerNo>88876888</brandOwnerNo>
-  <labelNoManufacturer>200001</labelNoManufacturer>
-  <labelNoBrandOwner>12345</labelNoBrandOwner>
+  <brandOwnerNo>cust123</brandOwnerNo>
+  <labelNoManufacturer>lbl123</labelNoManufacturer>
+  <labelNoBrandOwner>brandlbl456</labelNoBrandOwner>
   <description>Tanzania Coffee</description>
   <shape>Special</shape>
   <width>117,5</width>
@@ -40,8 +40,8 @@
   <directionNo>8</directionNo>
   <labelsAcross>1</labelsAcross>
   <labelsForward>1.000</labelsForward>
-  <dieNo>11222</dieNo>
-  <materialNo1>89407</materialNo1>
+  <dieNo>die123</dieNo>
+  <materialNo1>mat123</materialNo1>
   <materialNo2/>
   <materialNo3/>
   <lacquerNo/>
