@@ -28,18 +28,18 @@
 ## Sample
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<label version="6" thousandsep="." decimalsep=",">
+<label version="6">
   <brandOwnerNo>cust123</brandOwnerNo>
   <labelNoManufacturer>lbl123</labelNoManufacturer>
   <labelNoBrandOwner>brandlbl456</labelNoBrandOwner>
   <description>Tanzania Coffee</description>
   <shape>Special</shape>
-  <width>117,5</width>
+  <width>117.5</width>
   <height>186</height>
   <cornerRadius>2</cornerRadius>
   <directionNo>8</directionNo>
   <labelsAcross>1</labelsAcross>
-  <labelsForward>1.000</labelsForward>
+  <labelsForward>1000</labelsForward>
   <dieNo>die123</dieNo>
   <materialNo1>mat123</materialNo1>
   <materialNo2/>
