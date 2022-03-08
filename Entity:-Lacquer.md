@@ -3,16 +3,16 @@
 | Name               | Required | Notes                                                         |
 | ------------------ | -------- | ------------------------------------------------------------- |
 | lacquerNo          |  Yes     | Primary key                                                   |
-| description        |          | Description only visible to the manufacturer                  |
-| productDescription |          | Description visible to the brandowner (and the manufacturer)  |
+| description        |          | Description visible to the brandowner (and the manufacturer)  |
+| productDescription |          | Description only visible to the manufacturer                  |
 
 ## Sample
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <lacquer version="2">
   <lacquer No>lac123</lacquer No>
-  <description>Glossy varnish (seen by manufacturer)</description>
-  <productDescription>Awesome shiney stuff (seen by customer)</productDescription>
+  <description>Awesome shiney stuff (seen by customer)</description>
+  <productDescription>Glossy varnish (seen by manufacturer)</productDescription>
 </lacquer >
 ```
 
