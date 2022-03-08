@@ -1,14 +1,14 @@
 # BrandOwner v1
 ## Properties
-| Name               | Required | Notes                                                         |
-| ------------------ | -------- | ------------------------------------------------------------- |
-| brandOwnerNo       |  Yes     | Primary key. Usually CustomerNo in ERP/MIS.                   |
-| name               |  Yes     | Name of the brandowner / customer                             |
-| address            |          |                                                               |
-| zipCode            |          |                                                               |
-| city               |          |                                                               |
-| country            |          |                                                               |
-| orgNo              |          |                                                               |
+| Name               | Required | Notes                                                                    |
+| ------------------ | -------- | ------------------------------------------------------------------------ |
+| brandOwnerNo       |  Yes     | Primary key. Usually CustomerNo in ERP/MIS.                              |
+| name               |  Yes     | Name of the brandowner / customer                                        |
+| address            |          |                                                                          |
+| zipCode            |          |                                                                          |
+| city               |          |                                                                          |
+| country            |          |                                                                          |
+| orgNo              |          | Organizational number. In most contries this is equal to the VAT number. |
 
 ## Sample
 ```
