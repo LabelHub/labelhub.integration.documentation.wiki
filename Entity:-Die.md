@@ -26,7 +26,7 @@
   <distanceForward>3</distanceForward>
   <labelsAcross>2</labelsAcross>
   <labelsForward>3</labelsForward>
-  <cornerRadius>1.5</cornerRadius>
+  <cornerRadius>2</cornerRadius>
   <materialWidth>271</materialWidth>
   <machineNo>1</machineNo>
   <printMethod>Digital</printMethod>
