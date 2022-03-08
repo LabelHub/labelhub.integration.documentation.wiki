@@ -13,7 +13,7 @@
 | labelsAcross        | integer |          | 0         | Number of labels side-by-side on the final roll/sheet (**not on the die!**). Usually `1`  |
 | labelsForward       | integer |          | 0         | Number of labels forward on the final roll/sheet (**not on the die!**). Often `1000`      |
 | dieNo               | string  |  Yes     |           | Foreign key for [die](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Die) |
-| directionNo         | string  |  Yes     |           | Foreign key for how the labels are finished. Usually between `1`-`8` or `sheet` or `fanfold` |
+| directionNo         | string  |  Yes     |           | Foreign key for how the labels are finished. Usually between `1`-`8` or `sheet` or `fanfold`, but LabelHub is usually setup to "know" the different finishing/direction keys used by the manufacturer |
 | materialNo1         | string  |          | (none)    | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material)         |
 | materialNo2         | string  |          |           | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material). Note: Currently not imported!         |
 | materialNo3         | string  |          |           | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material). Note: Currently not imported!         |
