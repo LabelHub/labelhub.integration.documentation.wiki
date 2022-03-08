@@ -20,10 +20,10 @@
 | lacquerNo           | string  |          | (none)    | Foreign key for the [lacquer](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Lacquer)(varnish)                                                  |
 | coreNo              | string  |          | (none)    | Foreign key for the core used on the final product. This usually coresponds to the diameter of the rollcore, eg. `76`   |
 | deleted             | boolean |          | `false`   | Option to mark a label as deleted. Set to `true` to mark it as deleted or leave empty or set to `false` to mark it as active  |
-| printMethod         | enum    |          | `digital` | The printmethod this die is intended for. Values: `digital` or `flexo`                |
-| stockQuantity       | integer |          |           | The shape of the labels on the die. Options: `square`, `round`, `oval` or `special`   |
-| notesInternal       | enum    |          | `special` | The shape of the labels on the die. Options: `square`, `round`, `oval` or `special`   |
-| notesExternal       | enum    |          | `special` | The shape of the labels on the die. Options: `square`, `round`, `oval` or `special`   |
+| printMethod         | enum    |          | `digital` | The printmethod this die is intended for. Values: `digital` or `flexo`                   |
+| stockQuantity       | integer |          |           | Amount of stock of this label stored at manufacturer.                                    |
+| notesInternal       | string  |          |           | Notes on this label only visible to the manufacturer                                     |
+| notesExternal       | string  |          |           | Notes on this label primarily visible to the brandowner (manufacturer can see it aswell) |
 
 ## Sample
 ```
