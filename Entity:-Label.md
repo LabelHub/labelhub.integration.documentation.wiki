@@ -3,7 +3,7 @@
 | Name                | Type    | Required | Default   | Notes                                                                                 |
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | brandOwnerNo        | string  |  Yes     |           | Foreign key to the [BrandOwner](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-BrandOwner) who owns the label |
-| labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer. Usually the primary/article product number for ERP/MIS |
+| labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer. Usually the primary product/article number from ERP/MIS |
 | labelNoBrandOwner   | string  |          |           | The labelnumber for the brandowner. Optional but highly recommended for usability!   |
 | description         | string  |  Yes     |           |                                                                                       |
 | shape               | enum    |          | `special` | The shape of the label. Options: `square`, `round`, `oval` or `special`               |
