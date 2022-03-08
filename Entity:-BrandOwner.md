@@ -2,7 +2,7 @@
 ## Properties
 | Name               | Required | Notes                                                         |
 | ------------------ | -------- | ------------------------------------------------------------- |
-| brandOwnerNo       |  Yes     | Primary key                                                   |
+| brandOwnerNo       |  Yes     | Primary key. Usually CustomerNo in ERP/MIS.                   |
 | name               |  Yes     | Name of the brandowner / customer                             |
 | address            |          |                                                               |
 | zipCode            |          |                                                               |
