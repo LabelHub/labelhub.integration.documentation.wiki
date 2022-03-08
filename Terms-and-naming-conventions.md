@@ -16,4 +16,7 @@ A Die is a tool used for cutting labels on an "endless" roll of printing materia
 Material is the substrate on which the label is printed
 
 ## Lacquer / Varnish
-Lacquer is the old term used in labelhub for varnish. Historical this entity has been named "lacquer" but it is been renamed to varnish in the future. The frontend in LabelHub shows "Varnish" to it's users in all places instead of "Lacquer", but the integration and backend entities are still named "Lacquer".
+Lacquer is the old term used in labelhub for varnish. Historical this entity has been named "lacquer", but it will be renamed to the correct term "varnish" in the future. The frontend in LabelHub already shows "Varnish" to it's users in all places instead of "Lacquer", but the integration and backend entities are still named "Lacquer" internally.
+
+## Label width/height vs. Die width/height
+Labelhub distinguishes between the label width/height and the die width/height. It is important to note that the width/height of the label represents the actual size of the finished label when looking at the label in its intended/neutral/natural orientation. The natural orientation is the one used when previewing a single label inside LabelHub. The die width/height represents the dimensions of the label as they are produced. The relation between width/height on the label and the corresponding die is always the orientation on the direction/finishing on the label. The label may be produced "on the side"(=rotated 90deg or 270deg) and thereby effectivly swapping width and height on the die compared to the label.
