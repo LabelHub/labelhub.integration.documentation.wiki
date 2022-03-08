@@ -2,7 +2,7 @@
 ## Properties
 | Name               | Required | Notes                                                         |
 | ------------------ | -------- | ------------------------------------------------------------- |
-| lacquerNo         |  Yes     | Primary key                                                   |
+| lacquerNo          |  Yes     | Primary key                                                   |
 | description        |          | Description only visible to the manufacturer                  |
 | productDescription |          | Description visible to the brandowner (and the manufacturer)  |
 
