@@ -3,8 +3,8 @@
 | Name               | Type    | Required | Default   | Notes                                                                                 |
 | ------------------ | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | dieNo              | string  |  Yes     |           | Primary key                                                                           |
-| width              | decimal |  Yes     |           | Width of the label on the die                                                         |
-| height             | decimal |  Yes     |           | Height of the label on the die                                                        |
+| width              | decimal |  Yes     |           | Width of the label on the die (see [notes] on sizes (https://github.com/LabelHub/labelhub.integration.documentation/wiki/Terms-and-naming-conventions#label-widthheight-vs-die-widthheight)       |
+| height             | decimal |  Yes     |           | Height of the label on the die (see [notes] on sizes (https://github.com/LabelHub/labelhub.integration.documentation/wiki/Terms-and-naming-conventions#label-widthheight-vs-die-widthheight)       |
 | distanceAcross     | decimal |  Yes     |           | Distance between each label across on the die                                         |
 | distanceForward    | decimal |  Yes     |           | Distance between each label forward on the die                                        |
 | labelsAcross       | integer |  Yes     |           | Number of labels on the die across the width of the die                               |
