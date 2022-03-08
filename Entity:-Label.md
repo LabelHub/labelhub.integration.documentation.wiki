@@ -4,14 +4,14 @@
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | brandOwnerNo        | string  |  Yes     |           | Foreign key to the [BrandOwner](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-BrandOwner) who owns the label |
 | labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer. Usually the primary product number              |
-| labelNoBrandOwner   | string  |          |           | The labelnumber for the brandowner. Optional but highly recommended for usabilithy!   |
+| labelNoBrandOwner   | string  |          |           | The labelnumber for the brandowner. Optional but highly recommended for usability!   |
 | description         | string  |  Yes     |           |                                                                                       |
 | shape               | enum    |          | `special` | The shape of the label. Options: `square`, `round`, `oval` or `special`               |
 | width               | decimal |  Yes     |           | Width of the label                                                                    |
 | height              | decimal |  Yes     |           | Height of the label                                                                   |
 | cornerRadius        | decimal |          |           | The radius of the corners of the label                                                |
-| labelsAcross        | integer |          | 0         | Number of labels side-by-side on the final roll/sheet (not on the die!). Usually `1`  |
-| labelsForward       | integer |          | 0         | Number of labels forward on the final roll/sheet (not on the die!). Often `1000`      |
+| labelsAcross        | integer |          | 0         | Number of labels side-by-side on the final roll/sheet (**not on the die!**). Usually `1`  |
+| labelsForward       | integer |          | 0         | Number of labels forward on the final roll/sheet (**not on the die!**). Often `1000`      |
 | dieNo               | string  |  Yes     |           | Foreign key for [die](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Die) |
 | directionNo         | string  |  Yes     |           | Foreign key for how the labels are finished. Usually between `1`-`8` or `sheet` or `fanfold` |
 | materialNo1         | string  |          | (none)    | Foreign key for [material](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Material)         |
