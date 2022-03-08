@@ -53,3 +53,6 @@
   <notesExternal>Notes seen by manufacturer and customer</notesExternal>
 </label>
 ```
+
+## Notes
+Note on the material: In the near future it will be possible to load multiple materials on one label inside LabelHub. This is why label-v6 has multiple material-fields, but only one is currently loaded. If `material2` and `material3` are populated they will be imported later on when the multi-material option is available inside LabelHub. This is expected to happen mid/late 2022.
