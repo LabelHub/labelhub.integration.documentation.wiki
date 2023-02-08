@@ -1,5 +1,5 @@
 # LabelHub Transfer App
-LabelHub have developed a small application which can be installed locally and will run as a service. This service will automatically monitor AWS S3 and transfer files to your local server and vice versa on folders you setup to be transfered to AWS S3.
+LabelHub have developed a small Windows 64bit application which can be installed locally and will run as a service. This service will automatically monitor AWS S3 and transfer files to your local server and vice versa on folders you setup to be transfered to AWS S3.
 
 ## Download
 [LabelHub Transfer App v1.0.8.1](https://labelhub-static-cdn.s3.eu-central-1.amazonaws.com/installs/labelhub-transfer-app-v1.0.8.1.exe) (SHA1: 5aaa4d584ea53eba90b59d0062a4c0349e6b8471)
@@ -7,5 +7,55 @@ LabelHub have developed a small application which can be installed locally and w
 The installation and the application itself is both digital signed by LabelHub Aps (Thumbprint: 00dd2cb4e735c576e972b76c60ccabe088)
 
 ## Install
-The installation needs administrative privileges to be able to install itself as a service. Either use "Run as administrator" or approve the request to elevate to administrative privileges during installation.
+The installation needs administrative privileges to be able to install itself as a service. Either use "Run as administrator" or approve the request to elevate to administrative privileges during installation. It is recommended to install at the default location in `C:\Program Files (x86)\LabelHub Filetransfer\`.
+
+## Configuration
+The default configuration just after installation does not monitor anything, even though the service will be techincal running. When installed for the first time a settingsfile will be copied into `C:\Program Files (x86)\LabelHub Filetransfer\appsettings.json` that looks like this:
+```
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.Hosting.Lifetime": "Information"
+    },
+  },
+  "Credentials": {
+    "AWS": {
+      "AccessKey": "",
+      "Secret": ""
+    }
+  },
+  "Hotfolders": {
+    "Upload": [
+      //{
+      //  "LocalPath": "C:\\something\\LabelHub\\upload\\xml",
+      //  "Filter": "*.xml",
+      //  "RemoteBucket": "labelhub-integration-l00???-test",
+      //  "RemotePath": "from-erp-to-labelhub/todo/xml"
+      //}
+    ],
+    "Download": [
+      //{
+      //  "RemoteBucket": "labelhub-integration-l00???-test",
+      //  "RemotePath": "from-labelhub-to-erp/sr-pdf",
+      //  "LocalPath": "C:\\something\\LabelHub\\download\\sr-pdf",
+      //  "IntervalSeconds": 10
+      //},
+      //{
+      //  "RemoteBucket": "labelhub-integration-l00???-test",
+      //  "RemotePath": "from-labelhub-to-erp/1up-pdf",
+      //  "LocalPath": "C:\\something\\LabelHub\\download\\1up-pdf",
+      //  "IntervalSeconds": 10
+      //},
+      //{
+      //  "RemoteBucket": "labelhub-integration-l00???-test",
+      //  "RemotePath": "from-labelhub-to-erp/1up-thumbnail",
+      //  "LocalPath": "C:\\something\\LabelHub\\download\\1up-thumbnail",
+      //  "IntervalSeconds": 10
+      //}
+    ]
+  }
+}
+```
+
 
