@@ -63,7 +63,18 @@ This is your AWS S3 credentials. During the setup of your account these credenti
 
 ### Hotfolders - Upload
 You can specify multiple folders to monitor and automatically upload to AWS S3. Each hotfolder definition has a `LocalPath` and a `Filter` which tells the service what local folder you want to monitor and what extension to monitor for.
+
 **Note: The `LocalPath` MUST be local and cannot be a network share or similar!**
+
 The `RemoteBucket` and `RemotePath` indicates the destination of your files. If you haven't already been supplied with these, please contact your labelhub representative.
 
+The service will continuously monitor the folder and as soon as new files, matching the filter, appear they will be transfered to AWS S3. The service will wait for any exclusive- and/or writelocks to be released before the file is transfered to AWS S3.
+
+### Hotfolders - Download
+It is possible to specify multiple remote folders to monitor and download from. LabelHub supplies many different types of files for download. These are part of the agreement you've made with LabelHub and if some files do not show up as expected, please contact LabelHub.
+
+Just as with the Upload-hotfolders, the Download hotfolders has an `RemoteBucket` and `RemotePath` which the service will check periodical according to the `IntervalSeconds`.
+Important note: The `RemotePath` should end with a `/`!
+
+###
 
