@@ -37,19 +37,19 @@ The default configuration just after installation does not monitor anything, eve
     "Download": [
       //{
       //  "RemoteBucket": "labelhub-integration-l00???-test",
-      //  "RemotePath": "from-labelhub-to-erp/sr-pdf",
+      //  "RemotePath": "from-labelhub-to-erp/sr-pdf/",
       //  "LocalPath": "C:\\something\\LabelHub\\download\\sr-pdf",
       //  "IntervalSeconds": 10
       //},
       //{
       //  "RemoteBucket": "labelhub-integration-l00???-test",
-      //  "RemotePath": "from-labelhub-to-erp/1up-pdf",
+      //  "RemotePath": "from-labelhub-to-erp/1up-pdf/",
       //  "LocalPath": "C:\\something\\LabelHub\\download\\1up-pdf",
       //  "IntervalSeconds": 10
       //},
       //{
       //  "RemoteBucket": "labelhub-integration-l00???-test",
-      //  "RemotePath": "from-labelhub-to-erp/1up-thumbnail",
+      //  "RemotePath": "from-labelhub-to-erp/1up-thumbnail/",
       //  "LocalPath": "C:\\something\\LabelHub\\download\\1up-thumbnail",
       //  "IntervalSeconds": 10
       //}
@@ -57,5 +57,13 @@ The default configuration just after installation does not monitor anything, eve
   }
 }
 ```
+There is a couple of importation sections in this configuration:
+### Credentials
+This is your AWS S3 credentials. During the setup of your account these credentials will be generated for you by LabelHub and you can contact your LabelHub representative if you do not have them already.
+
+### Hotfolders - Upload
+You can specify multiple folders to monitor and automatically upload to AWS S3. Each hotfolder definition has a `LocalPath` and a `Filter` which tells the service what local folder you want to monitor and what extension to monitor for.
+**Note: The `LocalPath` MUST be local and cannot be a network share or similar!**
+The `RemoteBucket` and `RemotePath` indicates the destination of your files. If you haven't already been supplied with these, please contact your labelhub representative.
 
 
