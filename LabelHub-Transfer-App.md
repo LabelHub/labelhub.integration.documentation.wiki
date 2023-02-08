@@ -58,7 +58,9 @@ The default configuration just after installation does not monitor anything, eve
 }
 ```
 
-Note that you'll have to restart the service in order to reload the configuration after you made changes to it. Either restart the service from [Control panel] -> [Services] -> Locate the service "LabelHub File Transfer Service" --> Right click and select "Restart". Or you can restart it by running this command at a console with administrative privileges:
+**Note that you'll have to restart the service in order to reload the configuration after you made changes to it.** 
+
+Either restart the service from [Control panel] -> [Services] -> Locate the service "LabelHub File Transfer Service" --> Right click and select "Restart". Or you can restart it by running this command at a console with administrative privileges:
 ```
 net stop "LabelHub File Transfer Service" && net start "LabelHub File Transfer Service"
 ```
