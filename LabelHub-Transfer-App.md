@@ -57,6 +57,10 @@ The default configuration just after installation does not monitor anything, eve
   }
 }
 ```
+
+Note that you'll have to restart the service in order to reload the configuration after you made changes to it. Either restart the service from [Control panel] -> [Services] -> Locate the service "LabelHub File Transfer Service" --> Right click and select "Restart". Or you can restart it by running this command at a console with administrative privileges:
+```net stop "LabelHub File Transfer Service" && net start "LabelHub File Transfer Service"```
+
 There is a couple of importation sections in this configuration:
 ### Credentials
 This is your AWS S3 credentials. During the setup of your account these credentials will be generated for you by LabelHub and you can contact your LabelHub representative if you do not have them already.
@@ -75,6 +79,4 @@ It is possible to specify multiple remote folders to monitor and download from. 
 
 Just as with the Upload-hotfolders, the Download hotfolders has an `RemoteBucket` and `RemotePath` which the service will check periodical according to the `IntervalSeconds`.
 Important note: The `RemotePath` should end with a `/`!
-
-###
 
