@@ -82,5 +82,6 @@ The service will continuously monitor the folder and as soon as new files, match
 It is possible to specify multiple remote folders to monitor and download from. LabelHub supplies many different types of files for download. These are part of the agreement you've made with LabelHub and if some files do not show up as expected, please contact LabelHub.
 
 Just as with the Upload-hotfolders, the Download hotfolders has an `RemoteBucket` and `RemotePath` which the service will check periodical according to the `IntervalSeconds`.
-Important note: The `RemotePath` should end with a `/`!
+
+**Important note: The `RemotePath` should end with a `/`!**
 
