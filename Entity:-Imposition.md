@@ -64,7 +64,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
   <identifier>order_123</identifier>
-  <machineNo>1</machineNo>
   <dieNo>D1004</dieNo>
   <labels>
     <label>
@@ -79,7 +78,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
   <identifier>order_123</identifier>
-  <machineNo>1</machineNo>
   <cellWidth>100.5</cellWidth>
   <cellHeight>80</cellHeight>
   <cellDistanceAcross>3</cellDistanceAcross>
