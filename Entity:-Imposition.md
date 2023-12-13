@@ -60,7 +60,7 @@
 ```
 
 ## Minimum sample using die for details on grid
-This will impose the label `101010` on all locations in the grid specified on the die `D1004`
+This will impose the label `101010` in all cells in the grid specified on the die `D1004`
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -75,7 +75,7 @@ This will impose the label `101010` on all locations in the grid specified on th
 ```
 
 ## Minimum sample with a virtual die(e.g. for laser cutting)
-This will impose the label `101010` on all locations in a 4x3 grid.
+This will impose the label `101010` in all cells in a 4x3 grid.
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
