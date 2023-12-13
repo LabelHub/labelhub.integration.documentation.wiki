@@ -56,7 +56,7 @@
     </label>
     ...
   </labels>
-</imposition >
+</imposition>
 ```
 
 ## Minimum sample using die for details on grid
@@ -71,7 +71,7 @@ This will impose the label `101010` in all cells in the grid specified on the di
       <labelNoManufacturer>101010</labelNoManufacturer>
     </label>
   </labels>
-</imposition >
+</imposition>
 ```
 
 ## Minimum sample with a virtual die(e.g. for laser cutting)
@@ -91,7 +91,7 @@ This will impose the label `101010` in all cells in a 4x3 grid.
       <labelNoManufacturer>101010</labelNoManufacturer>
     </label>
   </labels>
-</imposition >
+</imposition>
 ```
 
 ## Sample with a virtual die and rotation
@@ -124,7 +124,7 @@ This will impose the label `A` and `B` alternating(e.g. front- and backside) in 
       <row>3</row>
     </label>
   </labels>
-</imposition >
+</imposition>
 ```
 
 ## Sample with a virtual die and advanced step and repeat
@@ -149,7 +149,7 @@ This will impose the label `AAA` and `BBB` side by side giving which will result
       <column>1</column>
     </label>
   </labels>
-</imposition >
+</imposition>
 ```
 
 ## Notes on rows and columns in imposition grids
