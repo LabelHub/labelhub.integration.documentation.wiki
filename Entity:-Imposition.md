@@ -160,5 +160,6 @@ If "wildcards" are used to create complex impositions, it worth noting that some
 2. Row is wildcard, column is specified
 3. Row is specified, column is wildcard
 4. Row is wildcard, column is wildcard
+
 The first condition that is met "wins" a particular cell!
 
