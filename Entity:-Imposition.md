@@ -14,15 +14,15 @@
 | cellCountForward    | integer |          | (die)     | Number of labels vertical on the imposition grid                                      |
 | clipBleed           | decimal |          | (setting) | The amount of bleed to keep on each cell. Defaults to manufacturer setting, usually 1mm |
 | sheetOffset         | decimal |          | (machine) | The offset on the grid. Defaults to the setting on the machine, but can be overriden |
-| labels              | array   |  Yes     |           | List of labels to impose. See label section for details |
+| labels              | array   |  Yes     |           | List of labels to impose. See [label section](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Imposition#Label) for details |
 
 ### Label
 
 | Name                | Type    | Required | Default   | Notes                                                                                 |
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | labelNoManufacturer | string  |  Yes     |           | Manufacturer labelnumber                                                              |
-| row                 | integer |          | `null` | The row to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available rows |
-| column              | integer |          | `null` | The column to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available columns |
+| row                 | integer |          | `null` | The row to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available rows. See notes on row/columns below! |
+| column              | integer |          | `null` | The column to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available columns. See notes on row/columns below! |
 | rotation            | integer |          |          | The rotation in degrees of the label in the cell. Must be either `0`, `90`, `180`, `270` or not specified. If not specified the rotation will use the default rotation of the label. |
 
 
@@ -42,7 +42,20 @@
   <clipBleed>1.25</clipBleed>
   <sheetOffset>7.5</sheetOffset>
   <labels>
-</labels>
+    <label>
+      <labelNoManufacturer>101010</labelNoManufacturer>
+      <row>0</row>
+      <column>1</column>
+      <rotation>90</rotation>
+    </label>
+    <label>
+      <labelNoManufacturer>101010</labelNoManufacturer>
+      <row>2</row>
+      <column>2</column>
+      <rotation>90</rotation>
+    </label>
+    ...
+  </labels>
 </imposition >
 ```
 
@@ -54,6 +67,9 @@
   <machineNo>1</machineNo>
   <dieNo>D1004</dieNo>
   <labels>
+    <label>
+      <labelNoManufacturer>101010</labelNoManufacturer>
+    </label>
   </labels>
 </imposition >
 ```
@@ -71,6 +87,9 @@
   <cellCountAcross>4</cellCountAcross>
   <cellCountForward>3</cellCountForward>
   <labels>
+    <label>
+      <labelNoManufacturer>101010</labelNoManufacturer>
+    </label>
   </labels>
 </imposition >
 ```
