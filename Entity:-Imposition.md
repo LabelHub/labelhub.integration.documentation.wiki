@@ -97,9 +97,10 @@
 ## Notes on rows and columns in imposition grids
 Labels are imposed in a grid-pattern with a number of columns and rows. The number of these are specified by either a die or by `cellCountAcross`/`cellCountForward`. The first row/column are zero-indexed and has the designation `0`.
 If a label is designated `row=0` and `column=0`, it will ONLY be placed at that exact location in the grid. If row/column is not defined("wildcard designation"), then it will be placed at ALL available locations. So a label with the designation `row=(not specified)`and `column=0` will fill the entire first column of the grid with that particular label. This reduces the need to specify each and every cell in the grid. Thereby reducing the number of nessesary `label`-sections in the file.
-If "wildcards" are used to create complex impositions, it worth noting that some designations take precedence over others. Generally a more specific designation will take precedence over a less specific designation. The order of this is:
+If "wildcards" are used to create complex impositions, it worth noting that some designations take precedence over others. Generally a more specific designation will take precedence over a less specific designation. The priority of this is:
 1. Row is specified, column is specified
 2. Row is wildcard, column is specified
-3. Row is specified, column is wildcard.
-4. Row is wildcard, column is wildcard.
+3. Row is specified, column is wildcard
+4. Row is wildcard, column is wildcard
+The first condition that is met "wins" a particular cell!
 
