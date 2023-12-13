@@ -60,7 +60,7 @@
 ```
 
 ## Minimum sample using die for details on grid
-This will impose the label 101010 on all locations in the grid specified on the die `D1004`
+This will impose the label `101010` on all locations in the grid specified on the die `D1004`
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -75,7 +75,7 @@ This will impose the label 101010 on all locations in the grid specified on the 
 ```
 
 ## Minimum sample with a virtual die(e.g. for laser cutting)
-This will impose the label 101010 on all locations in a 4x3 grid.
+This will impose the label `101010` on all locations in a 4x3 grid.
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -95,7 +95,7 @@ This will impose the label 101010 on all locations in a 4x3 grid.
 ```
 
 ## Sample with a virtual die and rotation
-This will impose the label A and B alternating(e.g. front- and backside) in each column(=each final roll) 
+This will impose the label `A` and `B` alternating(e.g. front- and backside) in each column(=each final roll) 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -128,7 +128,7 @@ This will impose the label A and B alternating(e.g. front- and backside) in each
 ```
 
 ## Sample with a virtual die and advanced step and repeat
-This will impose the label A and B side by side giving which will result in a roll of A and a roll of B labels.
+This will impose the label `AAA` and `BBB` side by side giving which will result in a roll of A and a roll of B labels.
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -141,11 +141,11 @@ This will impose the label A and B side by side giving which will result in a ro
   <cellCountForward>4</cellCountForward>
   <labels>
     <label>
-      <labelNoManufacturer>A</labelNoManufacturer>
+      <labelNoManufacturer>AAA</labelNoManufacturer>
       <column>0</column>
     </label>
     <label>
-      <labelNoManufacturer>B</labelNoManufacturer>
+      <labelNoManufacturer>BBB</labelNoManufacturer>
       <column>1</column>
     </label>
   </labels>
