@@ -28,7 +28,7 @@
 
 ## Full sample
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <imposition version="1">
   <identifier>order_123</identifier>
   <machineNo>1</machineNo>
@@ -62,7 +62,7 @@
 ## Minimum sample using die for details on grid
 This will impose the label `101010` in all cells in the grid specified on the die `D1004`
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <imposition version="1">
   <identifier>order_123</identifier>
   <dieNo>D1004</dieNo>
@@ -77,7 +77,7 @@ This will impose the label `101010` in all cells in the grid specified on the di
 ## Minimum sample with a virtual die(e.g. for laser cutting)
 This will impose the label `101010` in all cells in a 4x3 grid.
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <imposition version="1">
   <identifier>order_123</identifier>
   <cellWidth>100.5</cellWidth>
@@ -97,7 +97,7 @@ This will impose the label `101010` in all cells in a 4x3 grid.
 ## Sample with a virtual die and rotation
 This will impose the label `A` and `B` alternating(e.g. front- and backside) in each column(=each final roll) 
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <imposition version="1">
   <identifier>order_123</identifier>
   <cellWidth>60</cellWidth>
@@ -130,7 +130,7 @@ This will impose the label `A` and `B` alternating(e.g. front- and backside) in 
 ## Sample with a virtual die and advanced step and repeat
 This will impose the label `AAA` and `BBB` side by side giving which will result in a roll of A and a roll of B labels.
 ```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <imposition version="1">
   <identifier>order_123</identifier>
   <cellWidth>120</cellWidth>
