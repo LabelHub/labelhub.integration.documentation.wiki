@@ -60,6 +60,7 @@
 ```
 
 ## Minimum sample using die for details on grid
+This will impose the label 101010 on all locations in the grid specified on the die `D1004`
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -74,6 +75,7 @@
 ```
 
 ## Minimum sample with a virtual die(e.g. for laser cutting)
+This will impose the label 101010 on all locations in a 4x3 grid.
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <imposition version="1">
@@ -87,6 +89,64 @@
   <labels>
     <label>
       <labelNoManufacturer>101010</labelNoManufacturer>
+    </label>
+  </labels>
+</imposition >
+```
+
+## Sample with a virtual die and rotation
+This will impose the label A and B alternating(e.g. front- and backside) in each column(=each final roll) 
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<imposition version="1">
+  <identifier>order_123</identifier>
+  <cellWidth>60</cellWidth>
+  <cellHeight>60</cellHeight>
+  <cellDistanceAcross>3</cellDistanceAcross>
+  <cellDistanceForward>3</cellDistanceForward>
+  <cellCountAcross>4</cellCountAcross>
+  <cellCountForward>4</cellCountForward>
+  <labels>
+    <label>
+      <labelNoManufacturer>A</labelNoManufacturer>
+      <row>0</row>
+    </label>
+    <label>
+      <labelNoManufacturer>B</labelNoManufacturer>
+      <row>1</row>
+    </label>
+    <label>
+      <labelNoManufacturer>A</labelNoManufacturer>
+      <row>2</row>
+    </label>
+    <label>
+      <labelNoManufacturer>B</labelNoManufacturer>
+      <row>3</row>
+    </label>
+  </labels>
+</imposition >
+```
+
+## Sample with a virtual die and advanced step and repeat
+This will impose the label A and B side by side giving which will result in a roll of A and a roll of B labels.
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<imposition version="1">
+  <identifier>order_123</identifier>
+  <cellWidth>120</cellWidth>
+  <cellHeight>120</cellHeight>
+  <cellDistanceAcross>3</cellDistanceAcross>
+  <cellDistanceForward>3</cellDistanceForward>
+  <cellCountAcross>2</cellCountAcross>
+  <cellCountForward>4</cellCountForward>
+  <labels>
+    <label>
+      <labelNoManufacturer>A</labelNoManufacturer>
+      <column>0</column>
+    </label>
+    <label>
+      <labelNoManufacturer>B</labelNoManufacturer>
+      <column>1</column>
     </label>
   </labels>
 </imposition >
