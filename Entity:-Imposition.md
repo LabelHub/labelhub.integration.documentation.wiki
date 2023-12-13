@@ -21,8 +21,8 @@
 | Name                | Type    | Required | Default   | Notes                                                                                 |
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | labelNoManufacturer | string  |  Yes     |           | Manufacturer labelnumber                                                              |
-| row                 | integer |          | `null` | The row to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available rows. See notes on row/columns below! |
-| column              | integer |          | `null` | The column to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available columns. See notes on row/columns below! |
+| row                 | integer |          | `null` | The row to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available rows. See [notes on row/columns](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Imposition#notes-on-rows-and-columns-in-imposition-grids) below! |
+| column              | integer |          | `null` | The column to place the artwork in inside the imposition grid. If not specified/null it will be placed in all available columns. See [notes on row/columns](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Imposition#notes-on-rows-and-columns-in-imposition-grids) below! |
 | rotation            | integer |          |          | The rotation in degrees of the label in the cell. Must be either `0`, `90`, `180`, `270` or not specified. If not specified the rotation will use the default rotation of the label. |
 
 
