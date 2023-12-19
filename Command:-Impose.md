@@ -1,6 +1,6 @@
-# Impose v1
+# ImposeCommand v1
 ## Properties
-### Imposition
+### ImposeCommand
 | Name                | Type    | Required | Default   | Notes                                                                                 |
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | identifier          | string  |  Yes     |           | Identification of the final imposition                                                |
@@ -29,7 +29,7 @@
 ## Full sample
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<imposition version="1">
+<imposecommand version="1">
   <identifier>order_123</identifier>
   <machineNo>1</machineNo>
   <dieNo>D1004</dieNo>
@@ -56,14 +56,14 @@
     </label>
     ...
   </labels>
-</imposition>
+</imposecommand>
 ```
 
 ## Minimum sample using die for details on grid
 This will impose the label `101010` in all cells in the grid specified on the die `D1004`
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<imposition version="1">
+<imposecommand version="1">
   <identifier>order_123</identifier>
   <dieNo>D1004</dieNo>
   <labels>
@@ -71,14 +71,14 @@ This will impose the label `101010` in all cells in the grid specified on the di
       <labelNoManufacturer>101010</labelNoManufacturer>
     </label>
   </labels>
-</imposition>
+</imposecommand>
 ```
 
 ## Minimum sample with a virtual die(e.g. for laser cutting)
 This will impose the label `101010` in all cells in a 4x3 grid.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<imposition version="1">
+<imposecommand version="1">
   <identifier>order_123</identifier>
   <cellWidth>100.5</cellWidth>
   <cellHeight>80</cellHeight>
@@ -91,14 +91,14 @@ This will impose the label `101010` in all cells in a 4x3 grid.
       <labelNoManufacturer>101010</labelNoManufacturer>
     </label>
   </labels>
-</imposition>
+</imposecommand>
 ```
 
 ## Sample with a virtual die and rotation
 This will impose the label `A` and `B` alternating(e.g. front- and backside) in each column(=each final roll) 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<imposition version="1">
+<imposecommand version="1">
   <identifier>order_123</identifier>
   <cellWidth>60</cellWidth>
   <cellHeight>60</cellHeight>
@@ -124,14 +124,14 @@ This will impose the label `A` and `B` alternating(e.g. front- and backside) in 
       <row>3</row>
     </label>
   </labels>
-</imposition>
+</imposecommand>
 ```
 
 ## Sample with a virtual die and advanced step and repeat
 This will impose the label `AAA` and `BBB` side by side giving which will result in a roll of A and a roll of B labels.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<imposition version="1">
+<imposecommand version="1">
   <identifier>order_123</identifier>
   <cellWidth>120</cellWidth>
   <cellHeight>120</cellHeight>
@@ -149,7 +149,7 @@ This will impose the label `AAA` and `BBB` side by side giving which will result
       <column>1</column>
     </label>
   </labels>
-</imposition>
+</imposecommand>
 ```
 
 ## Notes on rows and columns in imposition grids
