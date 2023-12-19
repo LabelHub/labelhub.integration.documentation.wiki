@@ -3,7 +3,7 @@
 ### ImposeCommand
 | Name                | Type    | Required | Default   | Notes                                                                                 |
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
-| identifier          | string  |  Yes     |           | Identification of the final imposition                                                |
+| identifier          | string  |  Yes     |           | Identification of the final imposition. This can and will later be used to reference the imposition and is usually used in order to identify the resulting PDF-file. |
 | machineNo           | string  |          |           | The idenfication of the machine this imposition is designated for. If not specified, labelhub will assume the default machine settings. It is recommended to specify a machine if at all possible. |
 | dieNo               | string  |          |           | The idenficiation of die to be used for this imposition. If none is specified, a virtual die is assumed. In such case it is very important to specify all cell-details below. |
 | cellWidth           | decimal |          | (die)     | The width of each cell in the imposition grid. See [Localization](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Generic-XML-file-information#localization) for information on handling of numbers                                        |
