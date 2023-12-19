@@ -1,4 +1,4 @@
-# Imposition v1
+# Impose v1
 ## Properties
 ### Imposition
 | Name                | Type    | Required | Default   | Notes                                                                                 |
