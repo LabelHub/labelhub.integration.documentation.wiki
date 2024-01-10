@@ -80,6 +80,7 @@ This will impose the label `101010` in all cells in a 4x3 grid.
 <?xml version="1.0" encoding="UTF-8"?>
 <imposecommand version="1">
   <identifier>order_123</identifier>
+  <machineNo>1</machineNo>
   <cellWidth>100.5</cellWidth>
   <cellHeight>80</cellHeight>
   <cellDistanceAcross>3</cellDistanceAcross>
@@ -100,6 +101,7 @@ This will impose the label `A` and `B` alternating(e.g. front- and backside) in 
 <?xml version="1.0" encoding="UTF-8"?>
 <imposecommand version="1">
   <identifier>order_123</identifier>
+  <machineNo>1</machineNo>
   <cellWidth>60</cellWidth>
   <cellHeight>60</cellHeight>
   <cellDistanceAcross>3</cellDistanceAcross>
@@ -133,6 +135,7 @@ This will impose the label `AAA` and `BBB` side by side giving which will result
 <?xml version="1.0" encoding="UTF-8"?>
 <imposecommand version="1">
   <identifier>order_123</identifier>
+  <machineNo>1</machineNo>
   <cellWidth>120</cellWidth>
   <cellHeight>120</cellHeight>
   <cellDistanceAcross>3</cellDistanceAcross>
