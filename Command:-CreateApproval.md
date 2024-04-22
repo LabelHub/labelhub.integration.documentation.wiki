@@ -8,7 +8,7 @@
 | DueDate             | Date    |  Yes     |                | Format: YYYY-MM-DD, must be UTC!                                                 |
 | SenderEmail         | string  |          | (current user) | Defaults to the user creating the approval. The email must exist as user in LabelHub! Otherwise it will automatic fallback to the creator user which usually will be a custom integration user. |
 | Branded             | bool    |          | Yes            | Should mail be sent to user with or without any company branding. This also applies to the webinterface when the user views the list of approvals. This defaults to manufacturer setting which is usually "yes", refer to LabelHub support to change the default. |
-| Allow1UpDownload    | bool    |          | Yes            | Should the recipient be able to download the 1Up file locally. This defaults to the manufacturer setting which is usually "yes", refer to LabelHub support to change the default                                                   |
+| Allow1UpDownload    | bool    |          | Yes            | Should the recipient be able to download the artwork 1up file locally. This defaults to the manufacturer setting which is usually "yes", refer to LabelHub support to change the default                                                   |
 
 ## Full sample
 ```
