@@ -23,4 +23,14 @@
 </CreateApprovalCommand>
 ```
 
+## Minimum sample
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<CreateApprovalCommand version="1">
+  <MLN>101010</MLN>
+  <RecipientEmail>person@somecustomer.com</RecipientEmail>
+  <DueDate>2024-06-28</DueDate>
+</CreateApprovalCommand>
+```
+
 
