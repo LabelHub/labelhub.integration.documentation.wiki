@@ -1,4 +1,5 @@
 # CreateApprovalCommand v1
+Note: If an existing approval on the same label exists, it will be cancelled and a new approval will be generated with the information in the CreateApprovalCommand.
 ## Properties
 ### CreateApprovalCommand
 | Name                | Type    | Required | Default        | Notes                                                                            |
