@@ -17,7 +17,7 @@
 <CreateApprovalCommand version="1">
   <MLN>101010</MLN>
   <RecipientEmail>person@somecustomer.com</RecipientEmail>
-  <Message>Please make sure to check validate that the background image is as desired</Message>
+  <Message>Please make sure to check that the background image is as you'd like!</Message>
   <DueDate>2024-06-28</DueDate>
   <SenderEmail>employee@mycompany.com</SenderEmail>
   <Branded>true</Branded>
