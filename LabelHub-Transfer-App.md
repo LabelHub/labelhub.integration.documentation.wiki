@@ -1,6 +1,8 @@
 # LabelHub Transfer App
 LabelHub have developed a small Windows 64bit application which can be installed locally and will run as a service. This service will automatically monitor AWS S3 and transfer files to your local server and vice versa on folders you setup to be transfered to AWS S3.
 
+The application can monitor local folders(not network shares!) and will automatically trigger and upload if any files are dropped into a monitored folder.
+
 ## Download
 [LabelHub Transfer App v1.0.8.1](https://labelhub-static-cdn.s3.eu-central-1.amazonaws.com/installs/labelhub-transfer-app-v1.0.8.1.exe) (SHA1: 5aaa4d584ea53eba90b59d0062a4c0349e6b8471)
 
