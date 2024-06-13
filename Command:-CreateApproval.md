@@ -22,7 +22,7 @@ Note: If an existing approval on the same label exists, it will be cancelled and
   <DueDate>2024-06-28</DueDate>
   <SenderEmail>employee@mycompany.com</SenderEmail>
   <Branded>true</Branded>
-  <AllowArtworkDownload>true</Allow1UpDownload>
+  <AllowArtworkDownload>true</AllowArtworkDownload>
 </CreateApprovalCommand>
 ```
 
