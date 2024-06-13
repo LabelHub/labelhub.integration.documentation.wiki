@@ -8,8 +8,8 @@
 ## Full sample
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<CancelApprovalCommand version="1">
-  <MLN>101010</MLN>
-</CancelApprovalCommand>
+<cancelapprovalcommand version="1">
+  <mln>101010</mln>
+</cancelapprovalcommand>
 ```
 
