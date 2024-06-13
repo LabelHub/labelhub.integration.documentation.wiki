@@ -3,7 +3,7 @@
 ### CancelApprovalCommand 
 | Name                | Type    | Required | Default        | Notes                                                                            |
 | ------------------- | ------- | -------- | -------------- | -------------------------------------------------------------------------------- |
-| MLN                 | string  |  Yes     |                | The Manufacturer Label Number for which to cancel any existing approvals.        |
+| mln                 | string  |  Yes     |                | The Manufacturer Label Number for which to cancel any existing approvals.        |
 
 ## Full sample
 ```
