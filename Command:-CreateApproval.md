@@ -9,8 +9,8 @@ Note: If an existing approval on the same label exists, it will be cancelled and
 | DueDate             | Date    |  Yes     |                | Format: YYYY-MM-DD, must be UTC!                                                 |
 | Message             | string  |          |                | Custom message to send to the recipient with the approval request                |
 | SenderEmail         | string  |          | (current user) | Defaults to the user creating the approval. The email must exist as user in LabelHub! Otherwise it will automatic fallback to the creator user which usually will be a custom integration user. |
-| Branded             | bool    |          | Yes            | Should mail be sent to user with or without any company branding. This also applies to the webinterface when the user views the list of approvals. This defaults to manufacturer setting which is usually "yes", refer to LabelHub support to change the default. |
-| AllowArtworkDownload    | bool    |          | Yes            | Should the recipient be able to download the artwork file locally. This defaults to the manufacturer setting which is usually "yes", refer to LabelHub support to change the default                                                   |
+| Branded             | bool    |          | True            | Should mail be sent to user with or without any company branding. This also applies to the webinterface when the user views the list of approvals. This defaults to manufacturer setting which is usually "yes", refer to LabelHub support to change the default. |
+| AllowArtworkDownload    | bool    |          | False            | Should the recipient be able to download the artwork file locally. This defaults to the manufacturer setting which is usually "yes", refer to LabelHub support to change the default                                                   |
 
 ## Full sample
 ```
