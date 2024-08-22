@@ -12,7 +12,7 @@ Note: If an existing approval on the same label exists, it will be cancelled and
 | senderEmail         | string  |          | (current user) | Defaults to the user creating the approval. The email must exist as user in LabelHub! Otherwise it will automatic fallback to the creator user which usually will be a custom integration user. |
 | ~~branded~~             | ~~bool~~    |          | ~~True~~            | Obsolete, replaced by `isReseller`. (~~Should mail be sent to user with or without any company branding. This also applies to the webinterface when the user views the list of approvals. This defaults to manufacturer setting which is usually "yes", refer to LabelHub support to change the default.~~) |
 | isReseller          | bool    |          | false           | This enables reseller functions for the approval process, like custom branding etc. |
-| allowArtworkDownload    | bool    |          | False            | Should the recipient be able to download the artwork file locally. This defaults to the manufacturer setting which is usually "yes", refer to LabelHub support to change the default                                                   |
+| allowArtworkDownload    | bool    |          | false            | Should the recipient be able to download the artwork file locally. This defaults to the manufacturer setting which is usually "false", refer to LabelHub support to change the default                                                   |
 
 ## Full sample
 ```
