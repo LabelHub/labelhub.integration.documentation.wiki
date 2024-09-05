@@ -1,6 +1,6 @@
-# MatchApprovalCommand v1
+# MatchArtworkCommand v1
 ## Properties
-### MatchApprovalCommand 
+### MatchArtworkCommand 
 | Name                | Type    | Required | Default        | Notes                                                                            |
 | ------------------- | ------- | -------- | -------------- | -------------------------------------------------------------------------------- |
 | mln                 | string  |  Yes     |                | The Manufacturer Label Number which to match the artwork to.                     |
