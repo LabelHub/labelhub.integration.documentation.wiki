@@ -8,10 +8,10 @@
 
 ## Full sample
 ```
-<?xml version=“1.0” encoding=“utf-8"?>
-<matchartworkcommand version=“1”>
-  <mln>101010</mln>
-  <artworkid>654215</artworkid>
+<?xml version="1.0" encoding="utf-8"?>
+<matchartworkcommand version="1">
+    <mln>101010</mln>
+    <artworkid>651515</artworkid>
 </matchartworkcommand>
 ```
 
