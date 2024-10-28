@@ -4,7 +4,7 @@ LabelHub have developed a small Windows 64bit application which can be installed
 The application can monitor local folders(not network shares!) and will automatically trigger and upload if any files are dropped into a monitored folder.
 
 ## Download
-[LabelHub Transfer App v1.0.8.5](https://labelhub-static-cdn.s3.eu-central-1.amazonaws.com/installs/labelhub-transfer-app-v1.0.8.5.exe) (SHA1: 4511b3a94a4efe2d71391b985deb942ccdc28b0f)
+[LabelHub Transfer App v1.0.8.5](https://labelhub-static-cdn.s3.eu-central-1.amazonaws.com/installs/labelhub-transfer-app-v1.0.8.14.exe) (SHA1: e83b6c733371bb4ea270621318c638b9e3aa9da1)
 
 The installation and the application itself is both digital signed by LabelHub Aps (Thumbprint: 00dd2cb4e735c576e972b76c60ccabe088)
 
