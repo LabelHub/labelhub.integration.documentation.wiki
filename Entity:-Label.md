@@ -2,6 +2,7 @@
 ## Properties
 | Name                | Type    | Required | Default   | Notes                                                                                 |
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
+| labelHubId          | long    |          |           | Internal LabelHubID. Primarily used for export from LabelHub |
 | brandOwnerNo        | string  |  Yes     |           | Foreign key to the [BrandOwner](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-BrandOwner) who owns the label |
 | labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer. Usually the primary product/article number from ERP/MIS |
 | labelNoBrandOwner   | string  |          |           | The labelnumber used by the brandowner. Optional but highly recommended for usability!   |
