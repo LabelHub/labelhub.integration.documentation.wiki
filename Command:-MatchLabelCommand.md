@@ -4,7 +4,7 @@
 | Name                | Type    | Required | Default        | Notes                                                                            |
 | ------------------- | ------- | -------- | -------------- | -------------------------------------------------------------------------------- |
 | labelId             | int     |  Yes     |                | The LabelID from LabelHub that should be matched to the MLN below                |
-| mln                 | string  |  Yes     |                | The Manufacturer Label Number which to match the artwork to.                     |
+| mln                 | string  |  Yes     |                | The Manufacturer Label Number which to match the label with.                     |
 
 ## Full sample
 ```
