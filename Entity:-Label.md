@@ -25,6 +25,8 @@
 | stockQuantity       | integer |          |           | Amount of stock of this label stored at manufacturer.                                    |
 | notesInternal       | string  |          |           | Notes on this label only visible to the manufacturer                                     |
 | notesExternal       | string  |          |           | Notes on this label primarily visible to the brandowner (manufacturer can see it aswell) |
+| dispenser           | boolean |          | `false`   | Should the labels be delivered in a dispenser?                                           |
+| maxRollDiameter     | integer |          | undefined | Set this if there is a limit to the final size of a finished roll. Undefined = no limit  |
 
 ## Sample
 ```
