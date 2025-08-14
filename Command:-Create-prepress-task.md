@@ -36,8 +36,8 @@ Note that the brandowner must match between the task and ALL links.
   <identifier>PPT-1234</identifier>
   <description>stuff</description>
   <dueDate>2025-08-21</dueDate>
-  <creatorEmail>some_employee@manufacturer.com</creatorEmail>
-  <assigneeEmail>some_employee@manufacturer.com</assigneeEmail>
+  <referenceEmail>customerservice_employee@manufacturer.com</referenceEmail>
+  <assigneeEmail>prepress_employee@manufacturer.com</assigneeEmail>
   <brandOwnerNo>cust1234</brandOwnerNo>
   <links>
     <link>
