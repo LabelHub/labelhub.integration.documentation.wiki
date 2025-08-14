@@ -51,6 +51,12 @@ Note that the brandowner must match between the task and ALL links.
         <value>PPT-1234</value>
       </values>
     </metadata>
+    <metadata>
+      <key>CustReference</key>
+      <values>
+        <value>PO8474</value>
+      </values>
+    </metadata>
   </metadata> 
 </createprepresstaskcommand>
 ```
