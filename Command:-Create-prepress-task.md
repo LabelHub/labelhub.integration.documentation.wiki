@@ -4,11 +4,14 @@
 ### CreatePrepressTaskCommand 
 | Name                | Type    | Required | Default        | Notes                                                                            |
 | ------------------- | ------- | -------- | -------------- | -------------------------------------------------------------------------------- |
+| identifier          | string  |          | (empty)        | If none is specified, the frontend will show internal prepress id as identifier  |
 | description         | string  |          | (empty)        |                                                                                  |
 | dueDate             | date?   |          | (none/`null`)  | Format: ISO_8601(e.g YYYY-MM-DD). UTC assumed if not specified!                  |
 | assigneeEmail       | string? |          | (none/`null`)  | The email must exist as user in LabelHub                                         |
 | brandOwnerNo        | string? |          | (none/`null`)  | The brandowner number, which must exist in LabelHub and must match ALL links!    |
 | links               | array   |          | (none)         | List of links to associate with the task. See [Links section](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Command:-Create-prepress-task#links) for details |
+
+| metadata            | array   |          | (none)         | List of metadata to add to the new task. See [Metadata section](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Command:-Create-prepress-task#metadata) for details |
 
 ### Links
 
@@ -19,11 +22,18 @@
 
 Note that the brandowner must match between the task and ALL links. 
 
+### Metadata
+
+| Name                | Type      | Required | Default   | Notes                                                                                 |
+| ------------------- | --------- | -------- | --------- | ------------------------------------------------------------------------------------- |
+| key                 | string    |  Yes     |           | A unique key for the metadata, the same key can only exist once per entity            |
+| values              | string[]  |  Yes     |           | Note that this can be a list of values, so even a single value must be specified as an array |
 
 ## Full sample
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <createprepresstaskcommand version="1">
+  <identifier>PPT-1234</identifier>
   <description>stuff</description>
   <dueDate>2025-08-21</dueDate>
   <assigneeEmail>some_employee@manufacturer.com</assigneeEmail>
@@ -34,6 +44,15 @@ Note that the brandowner must match between the task and ALL links.
       <identifier>101010</identifier>
     </link>
   </links> 
+  <metadata>
+    <metadata>
+      <key>InternalIDs</key>
+      <values>
+        <value>1234</value>
+        <value>PPT-1234</value>
+      </values>
+    </metadata>
+  </metadata> 
 </createprepresstaskcommand>
 ```
 
