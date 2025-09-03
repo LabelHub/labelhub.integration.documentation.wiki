@@ -4,7 +4,7 @@
 ### UpsertPrepressTaskCommand 
 | Name                | Type    | Required | Default        | Notes                                                                            |
 | ------------------- | ------- | -------- | -------------- | -------------------------------------------------------------------------------- |
-| identifier          | string  |          | (empty)        | If none is specified, the command will work just like the CreatePrepressTaskCommand. Otherwise this will be used as lookup key. If multiple matches are found, the latest will be updated.  |
+| identifier          | string  |          | (empty)        | If none is specified, the command will work just like the [CreatePrepressTaskCommand](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Command:-Create-prepress-task). Otherwise this will be used as lookup key. If multiple matches are found, the latest will be updated.  |
 | description         | string  |          | (empty)        |                                                                                  |
 | dueDate             | date?   |          | (none/`null`)  | Format: ISO_8601(e.g YYYY-MM-DD). UTC assumed if not specified!                  |
 | referenceEmail      | string? |          | (current user) | Defaults to the user creating the prepress task. The email must exist as user in LabelHub! Otherwise it will automatic fallback to the creator user which usually will be a custom integration user.                                         |
