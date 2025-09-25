@@ -102,8 +102,77 @@
 | Phone                   | string           |                                                                                          |
 
 
+# Example
 
-
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<SalesOrder version="1"
+    xmlns="http://labelhub.com/LH_1-0">
+    <billingAddress>
+        <name>somebilling</name>
+    </billingAddress>
+    <deliveryAddress>
+        <name>somedelivery</name>
+    </deliveryAddress>
+    <brandOwner>
+        <brandOwnerNo></brandOwnerNo>
+        <address></address>
+        <city></city>
+        <country></country>
+        <name>SomeBrandOwner</name>
+        <zipCode></zipCode>
+        <orgNo></orgNo>
+    </brandOwner>
+    <createdAt></createdAt>
+    <currency>EUR</currency>
+    <labelHubId>45</labelHubId>
+    <message>My message</message>
+    <purchaseOrderNumber>Some PO</purchaseOrderNumber>
+    <requestedDeliveryDate></requestedDeliveryDate>
+    <status>SALESORDERSTATUS_PENDING</status>
+    <lines>
+        <line>
+            <description>DieCost</description>
+            <priceEach>103</priceEach>
+            <priceUnit>1</priceUnit>
+            <quantity>1</quantity>
+            <summary></summary>
+        </line>
+        <line>
+            <description></description>
+            <priceEach>100</priceEach>
+            <priceUnit>1000</priceUnit>
+            <quantity>1000</quantity>
+            <summary></summary>
+            <label>
+                <cornerRadius></cornerRadius>
+                <createdAt/>
+                <description/>
+                <height/>
+                <labelNoBrandOwner/>
+                <labelNoManufacturer/>
+                <labelsAcross/>
+                <labelsForward/>
+                <notesExternal/>
+                <notesInternal/>
+                <printMethod/>
+                <shape/>
+                <status/>
+                <stockQuantity/>
+                <width/>
+                <dispenser>false</dispenser>
+                <maxRollDiameter/>
+            </label>
+        </line>
+    </lines>
+    <summary>
+        <brandOwnerName></brandOwnerName>
+        <createdByUserName></createdByUserName>
+        <priceTotal>123</priceTotal>
+        <quantityTotal></quantityTotal>
+    </summary>
+</SalesOrder>
+```
 
 
 
