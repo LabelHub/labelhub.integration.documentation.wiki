@@ -7,9 +7,7 @@ XML files need to have a single root element and in the case of integration with
 * label
 * material
 * lacquer
-* imposition
-
-...and others, see menu to the right for more information
+* etc
 
 The encoding in the prolog-element is used to determin the encoding for the import. It is highly recommended to use UTF-8 as encoding since it is the only one LabelHub official support.
 
