@@ -19,10 +19,11 @@ MetaData in LabelHub can have different datatypes. The datatype has no structura
 | `MetaDataType_Hyperlink` | The value must be created using markdown-notation, so `[text](url)`                   |
 
 ### MetaData behaviours
+Metadata in LabelHub can "behave" in different ways depending on what the metadata will be used for. Some metadata is just plain information while others are critical "keys" that needs to be searchable and be included in filters.
 | Datatype                    | Notes                                                                                         |
 | --------------------------- | --------------------------------------------------------------------------------------------- |
 | `MetaDataBehaviour_None`    | The metadata is just stored as-is and will be displayed inside LabelHub                       |
-| `MetaDataBehaviour_Indexed` | The metadata will be indexed on the related entity and can be used in searches and filtering. |
+| `MetaDataBehaviour_Indexed` | The metadata will be indexed on the related entity for searching and filtering.               |
 
 Note: Always use the `None`-behaviour if at all possible. Having many indexed metadata on entities can affect performance and can give excessive "false positives" when searching in LabelHub. It is therefore the recommendation to careful consider, if the data needs to be indexed or not. If there is any doubt about what to do in a specific usecase, please contact your LabelHub representative!
 
