@@ -37,6 +37,7 @@ Note: Always use the `None`-behaviour if at all possible. Having many indexed me
   <metadata>
     <metadata>
       <key>InternalIDs</key>
+      <behaviour>MetaDataBehaviour_Indexed</behaviour>
       <values>
         <value>1234</value>
         <value>PPT-1234</value>
@@ -51,7 +52,7 @@ Note: Always use the `None`-behaviour if at all possible. Having many indexed me
   </metadata> 
 </label>
 ```
-### Metadata in Imposition-entity
+### Metadata in Impose-command
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <imposecommand version="1">
@@ -68,16 +69,16 @@ Note: Always use the `None`-behaviour if at all possible. Having many indexed me
   </labels>
   <metadata>
     <metadata>
-      <key>InternalIDs</key>
-      <values>
-        <value>1234</value>
-        <value>PPT-1234</value>
-      </values>
-    </metadata>
-    <metadata>
       <key>SomeReference</key>
       <values>
         <value>PO8474</value>
+      </values>
+    </metadata>
+    <metadata>
+      <key>SomePriceInfo</key>
+      <type>MetaDataType_Numeric</type>
+      <values>
+        <value>15275.00</value>
       </values>
     </metadata>
   </metadata> 
