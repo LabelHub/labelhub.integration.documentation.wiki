@@ -41,7 +41,7 @@ Packaging in LabelHub are simple, it is simply a root wrapper named `labelhubpac
   </die>
 </labelhubpackage>
 ```
-Here there is a dependency from the label to the die with dienumber "123". In this case LabelHub will first import the die-section, because of the dependency, and afterwards import the label-section.
+Here there is a dependency from the label to the die with dienumber `123`. In this case LabelHub will first import the `die`-section, because of the dependency, and afterwards import the `label`-section.
 
 Please refer to the rest of the documentation for each of the different types of entities.
 
