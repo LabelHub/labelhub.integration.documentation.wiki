@@ -1,13 +1,14 @@
 # XML description
 
 ## General root formatting
-XML files need to have a single root element and in the case of integration with LabelHub the naming of the root element is used to determin what type of entity is in the file. Currently these rootnames/entities are valid:
+XML files need to have a single root element and in the case of integration with LabelHub the naming of the root element is used to determin what type of entity is in the file. There are multiple rootnames/entities available, e.g:
 * brandowner
 * die
 * label
 * material
 * lacquer
 * imposition
+...and others, see menu to the right for more information
 
 The encoding in the prolog-element is used to determin the encoding for the import. It is highly recommended to use UTF-8 as encoding since it is the only one LabelHub official support.
 
