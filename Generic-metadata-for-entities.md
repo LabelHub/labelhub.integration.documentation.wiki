@@ -1,4 +1,4 @@
-## Metadata on entities
+## MetaData on entities
 LabelHub supports generic metadata on entities. These can be added in an XML import and will automatically be added to the entity after it has been create/updated. Metadata consists of a type, a key and a value(s). Depending on the type of metadata there can be requirements to the contents of the value. 
 
 ### Properties
@@ -6,9 +6,25 @@ LabelHub supports generic metadata on entities. These can be added in an XML imp
 | Name                | Type      | Required | Default   | Notes                                                                                 |
 | ------------------- | --------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | key                 | string    |  Yes     |           | A unique key for the metadata, the same key can only exist once per entity            |
+| type                | enum      |          | `MetaDataType_Text`         | See MetaData data types for information                             |
+| behaviour           | enum      |          | `MetaDataBehaviour_None`    | See MetaData behaviours for information                             |
 | values              | string[]  |  Yes     |           | Note that this can be a list of values, so even a single value must be specified as an array |
-| type                | enum      |          | `MetaDataType_Text`         |              |
-| behaviour           | enum      |          | `MetaDataBehaviour_Indexed` |              |
+
+### MetaData data types
+MetaData in LabelHub can have different datatypes. The datatype has no structural significance, but are instead used for correctly displaying information in the frontend. The datatype can also have significance during integrations, where data manipulation occurs.
+| Datatype                | Notes                                                                                  |
+| ------------------------ | ------------------------------------------------------------------------------------- |
+| `MetaDataType_Text`      | Simple string representation, which will be displayed as-is.                          |
+| `MetaDataType_Numeric`   | Numeric value which will be displayed in the frontend with correct formatting according to the users locale setting. The values stored on the metadata must be formatted as proper json numbers, e.g `1234.67`                              |
+| `MetaDataType_Hyperlink` | The value must be created using markdown-notation, so `[text](url)`                   |
+
+### MetaData behaviours
+| Datatype                    | Notes                                                                                         |
+| --------------------------- | --------------------------------------------------------------------------------------------- |
+| `MetaDataBehaviour_None`    | The metadata is just stored as-is and will be displayed inside LabelHub                       |
+| `MetaDataBehaviour_Indexed` | The metadata will be indexed on the related entity and can be used in searches and filtering. |
+
+Note: Always use the `None`-behaviour if at all possible. Having many indexed metadata on entities can affect performance and can give excessive "false positives" when searching in LabelHub. It is therefore the recommendation to careful consider, if the data needs to be indexed or not. If there is any doubt about what to do in a specific usecase, please contact your LabelHub representative!
 
 ## Sample
 ### Metadata in Label-entity
