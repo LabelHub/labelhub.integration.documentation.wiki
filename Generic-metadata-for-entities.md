@@ -70,6 +70,7 @@ Note: Always use the `None`-behaviour if at all possible. Having many indexed me
   <metadata>
     <metadata>
       <key>SomeReference</key>
+      <behaviour>MetaDataBehaviour_Indexed</behaviour>
       <values>
         <value>PO8474</value>
       </values>
