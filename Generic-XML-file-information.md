@@ -22,6 +22,29 @@ Sample of XML-file format illustrating the prolog and a die rootelement
 </die>
 ```
 
+## Packaging
+It is possible to send multiple entities in one file by sending them in one "package". This can be useful when there are dependencies, like a dependency from a Label to a BrandOwner, Die, Material or similar. Labelhub will automatically import entities inside a package in the correct order to ensure dependencies resolve correctly during import. It is possible to send all types of Labelhub XML commands and entities in a package as the package is just a wrapper of multiple XML-files.
+Please note that importing packages are NOT an atomic nor idempotent operation! So while some(or all!) of the entities/commands in a package fail to import, the package will be marked as "successfull" if the package itself is parsable. This can make debugging issues problematic, so only use packaging when dependencies are required to resolve correctly, otherwise single entity files are prefered!
+
+Packaging in LabelHub are simple, it is simply a root wrapper named `labelhubpackage` around the entities. So a simple example would be:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<labelhubpackage>
+  <label version="6">
+    ...
+    <dieNo>123</dieNo>
+    ...
+  </label>
+  <die version="3">
+    <number>123</number>
+    ...
+  </die>
+</labelhubpackage>
+```
+Here there is a dependency from the label to the die with dienumber "123". In this case LabelHub will first import the die-section, because of the dependency, and afterwards import the label-section.
+
+Please refer to the rest of the documentation for each of the different types of entities.
+
 ## Versioning
 LabelHub uses a versioning system of the XML-structure to make integrations more resilient. A new version is introduced when a breaking change are made, eg. renaming a field. The versioning is done via the version-attribute on the root element. Each entity type has it's own series of versionnumbers.
 
