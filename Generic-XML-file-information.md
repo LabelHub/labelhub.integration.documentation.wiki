@@ -21,7 +21,7 @@ Sample of XML-file format illustrating the prolog and a die rootelement
 ```
 
 ## Packaging
-It is possible to send multiple entities in one file by sending them in one "package". This can be useful when there are dependencies, like a dependency from a Label to a BrandOwner, Die, Material or similar. Labelhub will automatically import entities inside a package in the correct order to ensure dependencies resolve correctly during import. It is possible to send all types of Labelhub XML commands and entities in a package as the package is just a wrapper of multiple XML-files.
+It is possible to send multiple entities in one file by sending them in one "package". This can be useful when there are dependencies, like a dependency from a Label to a BrandOwner, Die, Material or similar. LabelHub will automatically import entities inside a package in the correct order to ensure dependencies resolve correctly during import. It is possible to send all types of LabelHub XML commands and entities in a package as the package is just a wrapper of multiple XML-files.
 Please note that importing packages are NOT an atomic nor idempotent operation! So while some(or all!) of the entities/commands in a package fail to import, the package will be marked as "successfull" if the package itself is parsable. This can make debugging issues problematic, so only use packaging when dependencies are required to resolve correctly, otherwise single entity files are prefered!
 
 Packaging in LabelHub are simple, it is simply a root wrapper named `labelhubpackage` around the entities. So a simple example would be:
