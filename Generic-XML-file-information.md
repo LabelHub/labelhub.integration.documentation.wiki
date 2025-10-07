@@ -23,15 +23,7 @@ Sample of XML-file format illustrating the prolog and a die rootelement
 ```
 
 ## Versioning
-LabelHub uses a versioning system of the XML-structure to make integrations more resilient. A new version is introduced when a breaking change are made, eg. renaming a field. The versioning is done via the version-attribute on the root element. Each entity type has it's own series of versionnumbers, here is the latest version numbers for each entitytype:
-| EntityType | Latest version |
-| ----------- | ----------- |
-| brandowner | 1 |
-| die        | 3 |
-| label      | 6 |
-| lacquer    | 2 |
-| material   | 2 |
-| imposition | 1 |
+LabelHub uses a versioning system of the XML-structure to make integrations more resilient. A new version is introduced when a breaking change are made, eg. renaming a field. The versioning is done via the version-attribute on the root element. Each entity type has it's own series of versionnumbers.
 
 It is always recommended to use the latest version, but older versions will be kept working as long as possible(and as long as someone uses them). If a very old version is used LabelHub might contact you and help you upgrade to a newer version.
 
