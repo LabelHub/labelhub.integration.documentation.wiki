@@ -5,7 +5,7 @@ LabelHub supports generic metadata on entities. These can be added in an XML imp
 
 | Name                | Type      | Required | Default   | Notes                                                                                 |
 | ------------------- | --------- | -------- | --------- | ------------------------------------------------------------------------------------- |
-| key                 | string    |  Yes     |           | A unique key for the metadata, the same key can only exist once per entity            |
+| key                 | string    |  Yes     |           | A unique key for the metadata, the same key can only exist once per entity. Only use `A-Z`, `a-z` and `0-9`, no special characters like spaces, tabs or dashes            |
 | type                | enum      |          | `MetaDataType_Text`         | See [MetaData data types](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Generic-metadata-for-entities) for information                             |
 | behaviour           | enum      |          | `MetaDataBehaviour_None`    | See [MetaData behaviours](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Generic-metadata-for-entities#metadata-behaviours) for information                             |
 | values              | string[]  |  Yes     |           | Note that this can be a list of values, so even a single value must be specified as an array |
