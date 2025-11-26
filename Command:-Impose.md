@@ -14,7 +14,7 @@
 | cellCountForward    | integer |          | (die)     | Number of labels vertical on the imposition grid                                      |
 | clipBleed           | decimal |          | (setting) | The amount of bleed to keep on each cell. Defaults to manufacturer setting, usually 1mm |
 | sheetOffset         | decimal |          | (machine) | The offset on the grid. Defaults to the setting on the machine, but can be overriden |
-| labels              | array   |  Yes     |           | List of labels to impose. See [label section](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-Imposition#Label) for details |
+| labels              | array   |  Yes     |           | List of labels to impose. See [label section](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Command:-Impose#label) for details |
 
 ### Label
 
