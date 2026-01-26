@@ -41,6 +41,8 @@ Packaging in LabelHub are simple, it is simply a root wrapper named `labelhubpac
 ```
 Here there is a dependency from the label to the die with dienumber `123`. In this case LabelHub will first import the `die`-section, because of the dependency, and afterwards import the `label`-section.
 
+**Important note: There is a hard limit of a maximum of 25 entities in one package!**
+
 Please refer to the rest of the documentation for each of the different types of entities.
 
 ## Versioning
