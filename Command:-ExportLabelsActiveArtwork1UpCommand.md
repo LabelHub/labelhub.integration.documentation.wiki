@@ -15,7 +15,7 @@
 ## Full sample
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<exportlabelsactiveartwork1up version="1">
+<exportlabelsactiveartwork1upcommand version="1">
   <labels>
     <label>
       <labelNoManufacturer>101010</labelNoManufacturer>
@@ -25,5 +25,5 @@
     </label>
     ...
   </labels>
-</exportlabelsactiveartwork1up>
+</exportlabelsactiveartwork1upcommand>
 ```
