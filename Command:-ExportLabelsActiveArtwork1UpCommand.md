@@ -1,29 +1,27 @@
-# ExportLabelsActiveArtwork1UpCommand v1
+# ExportCurrentArtworkForLabel v1
 ## Properties
-### ExportLabelsActiveArtwork1UpCommand
-| Name   | Type  | Required | Default | Notes                                                                                                                                                     |
-|--------|-------|----------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| labels | array | Yes      |         | List of relevant labels. The command will export a PDF file of the active artwork 1UP for each label in the list. See [label section](#label) for details |
-
-### Label
-
-| Name                | Type    | Required | Default | Notes                                                                                                                                                                                                                                                                                                 |
-|---------------------|---------|----------|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| labelNoManufacturer | string  | Yes      |         | Manufacturer labelnumber                                                                                                                                                                                                                                                                              |
-
+### ExportCurrentArtworkForLabelCommand
+| Name                | Type   | Required | Default | Notes                                                                                                                             |
+|---------------------|--------|----------|---------|-----------------------------------------------------------------------------------------------------------------------------------|
+| labelNoManufacturer | string | Yes      |         | Manufacturer labelnumber. The command will export a PDF file of the current (the latest) artwork for the label with given number. |
 
 ## Full sample
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<exportlabelsactiveartwork1upcommand version="1">
-  <labels>
-    <label>
+<exportcurrentartworkforlabelcommand version="1">
+  <labelNoManufacturer>101010</labelNoManufacturer>
+</exportcurrentartworkforlabelcommand>
+```
+
+## Export for multiple labels with LabelHubPackage
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<labelhubpackage>
+    <exportcurrentartworkforlabelcommand version="1">
       <labelNoManufacturer>101010</labelNoManufacturer>
-    </label>
-    <label>
-      <labelNoManufacturer>101010</labelNoManufacturer>
-    </label>
-    ...
-  </labels>
-</exportlabelsactiveartwork1upcommand>
+    </exportcurrentartworkforlabelcommand>
+    <exportcurrentartworkforlabelcommand version="1">
+      <labelNoManufacturer>101011</labelNoManufacturer>
+    </exportcurrentartworkforlabelcommand>
+</labelhubpackage>
 ```
