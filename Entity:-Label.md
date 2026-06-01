@@ -4,8 +4,8 @@
 | ------------------- | ------- | -------- | --------- | ------------------------------------------------------------------------------------- |
 | labelHubId          | long    |          |           | Internal LabelHubID. Primarily used for export from LabelHub |
 | brandOwnerNo        | string  |  Yes     |           | Foreign key to the [BrandOwner](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Entity:-BrandOwner) who owns the label |
-| labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer. Usually the primary product/article number from ERP/MIS |
-| labelNoBrandOwner   | string  |          |           | The labelnumber used by the brandowner. Optional but highly recommended for usability!   |
+| labelNoManufacturer | string  |  Yes     |           | The labelnumber for the manufacturer("MLN"). Usually the primary product/article number from ERP/MIS |
+| labelNoBrandOwner   | string  |          |           | The labelnumber used by the brandowner("CLN"). Optional but highly recommended for usability!   |
 | description         | string  |  Yes     |           |                                                                                       |
 | shape               | enum    |          | `special` | The shape of the label. Options: `square`, `round`, `oval` or `special`               |
 | width               | decimal |  Yes     |           | Width of the label (see [notes](https://github.com/LabelHub/labelhub.integration.documentation/wiki/Terms,-naming-and-other-conventions#label-widthheight-vs-die-widthheight) on size)                                                                    |
