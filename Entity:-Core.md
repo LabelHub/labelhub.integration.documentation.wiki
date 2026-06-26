@@ -3,7 +3,7 @@
 | Name               | Required | Notes                                                         |
 | ------------------ | -------- | ------------------------------------------------------------- |
 | coreNo             |  Yes     | Primary key                                                   |
-| description        |          | Descriptionof the core, typically the diameter and material   |
+| description        |          | Description of the core, typically the diameter and material  |
 
 ## Sample
 ```
