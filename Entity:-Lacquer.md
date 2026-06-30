@@ -10,7 +10,7 @@
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <lacquer version="2">
-  <lacquer No>lac123</lacquer No>
+  <lacquerNo>lac123</lacquerNo>
   <description>Awesome shiney stuff (seen by customer)</description>
   <productDescription>Glossy varnish (seen by manufacturer)</productDescription>
 </lacquer >
