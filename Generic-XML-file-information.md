@@ -50,23 +50,12 @@ LabelHub uses a versioning system of the XML-structure to make integrations more
 
 It is always recommended to use the latest version, but older versions will be kept working as long as possible(and as long as someone uses them). If a very old version is used LabelHub might contact you and help you upgrade to a newer version.
 
-## Localization
-Some entities uses floating point numbers and in order to ease formatting of those, it is possible to override decimal- and/or thousandsseperators. This is also done as an attribute on the root element. 
-```
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<label version="3" decimalsep="," thousandsep="." >
-  ...
-  <width>117,5</width>
-  ...
-  <labelsForward>1.000</labelsForward>
-  ...
-</label>
-```
-The default decimal seperator is a period/full stop. The default thousandsseperator is none/empty. An example of a default number would be `1234.56`. 
+## Number format
+The default decimal-separator is a period/full stop (`.`). The default thousand-separator is none/empty. An example of a default number would be `1234.56`, where the whole number is `1234` and the decimal is `.56`.
 
-**If possible it is recommended to use the default and not override the seperators.**
+We strongly recommend to use the default format, but feel free to contact us if you are using a different number format.
 
 ## Naming of files
 The name of the files sent to LabelHub does not have any technical effect on the import itself. The only requirment is that the files have the `.xml`-extension. However, it is our experience that naming the file with the pattern `{entityType}_{primarykey}.xml`(eg. `label_1234.xml`) makes things easy to debug in case of issues. Another option is to add a timestamp to make them unique (eg. `{entityType}_{primarykey}_{epochtimestamp}.xml` => `label_1234_1646736715.xml`).
 
-**If possible it is recommended to use add some sort of random number or timestamp to the end of the filenames to make sure they are unique.**
+**If possible it is recommended to add some sort of random number or timestamp to the end of the filenames to make sure they are unique.**
